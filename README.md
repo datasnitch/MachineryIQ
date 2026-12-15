@@ -1,5 +1,7 @@
 <div align="center">
 
+[![CI](https://github.com/sharau09/AEGIS-AI/actions/workflows/tests.yml/badge.svg)](https://github.com/sharau09/AEGIS-AI/actions/workflows/tests.yml)
+
 <img src="assets/aegis-hero.svg" alt="AEGIS AI — Predictive Maintenance" width="100%">
 
 <br>
