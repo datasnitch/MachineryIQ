@@ -5,7 +5,7 @@ from .config import MODEL_PATH
 from .predict import load_model, predict_one
 
 app = FastAPI(
-    title="AEGIS AI API",
+    title="MachineryIQ API",
     version="1.0.0",
     description="Educational predictive-maintenance inference API.",
 )
@@ -22,7 +22,7 @@ class SensorReading(BaseModel):
 
 @app.get("/")
 def home():
-    return {"message": "AEGIS AI API is running"}
+    return {"message": "MachineryIQ API is running"}
 
 
 @app.get("/health")

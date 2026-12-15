@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title">
-<title id="title">AEGIS AI System Architecture</title>
+<title id="title">MachineryIQ System Architecture</title>
 <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#091724"/><stop offset="1" stop-color="#14283a"/></linearGradient><linearGradient id="line"><stop stop-color="#55ead0"/><stop offset="1" stop-color="#8998ff"/></linearGradient><filter id="s"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000" flood-opacity=".25"/></filter></defs>
 <rect width="1200" height="560" rx="24" fill="url(#bg)"/>
-<text x="60" y="62" fill="#6bead5" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3">AEGIS AI / SYSTEM MAP</text>
+<text x="60" y="62" fill="#6bead5" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3">MachineryIQ / SYSTEM MAP</text>
 <text x="60" y="103" fill="#eaf5f7" font-family="Arial,sans-serif" font-size="30" font-weight="700">From sensor signals to maintenance insight</text>
 <g stroke="url(#line)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
 <path d="M250 260H300"/><path d="M500 260H550"/><path d="M750 260H800"/><path d="M900 325V390H700V420"/><path d="M900 325V390H1000V420"/>

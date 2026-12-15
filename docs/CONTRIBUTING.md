@@ -1,4 +1,4 @@
-# Contributing to AEGIS AI
+# Contributing to MachineryIQ
 
 Thanks for considering a contribution.
 

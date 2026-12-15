@@ -1,12 +1,6 @@
-__pycache__/
-*.py[cod]
-.venv/
-venv/
 .env
-.DS_Store
+venv/
+__pycache__/
+*.pyc
 .pytest_cache/
-.streamlit/secrets.toml
-models/*.joblib
-reports/*.csv
-data/raw/*.csv
-!data/raw/.gitkeep
+.DS_Store

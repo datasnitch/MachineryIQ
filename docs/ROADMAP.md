@@ -1,4 +1,4 @@
-# AEGIS AI — Engineering Roadmap
+# MachineryIQ — Engineering Roadmap
 
 This roadmap separates the current demo baseline from future enhancements.
 

@@ -1,8 +1,8 @@
 <div align="center">
 
-[![CI](https://github.com/sharau09/AEGIS-AI/actions/workflows/tests.yml/badge.svg)](https://github.com/sharau09/AEGIS-AI/actions/workflows/tests.yml)
+[![CI](https://github.com/sharau09/MachineryIQ/actions/workflows/tests.yml/badge.svg)](https://github.com/sharau09/MachineryIQ/actions/workflows/tests.yml)
 
-<img src="assets/aegis-hero.svg" alt="AEGIS AI — Predictive Maintenance" width="100%">
+<img src="assets/machineryiq-hero.svg" alt="MachineryIQ — Predictive Maintenance" width="100%">
 
 <br>
 
@@ -14,7 +14,7 @@
 
 **A predictive-maintenance ML prototype that translates machine sensor readings into interpretable failure-risk estimates and inspection prompts.**
 
-[Repository](https://github.com/sharau09/AEGIS-AI) · [Architecture](#-architecture) · [Quick start](#-quick-start)
+[Repository](https://github.com/sharau09/MachineryIQ) · [Architecture](#-architecture) · [Quick start](#-quick-start)
 
 </div>
 
@@ -22,7 +22,7 @@
 
 ## Overview
 
-Machine operating conditions can provide useful signals for maintenance planning. AEGIS AI explores a small predictive-maintenance workflow using industrial-style sensor features such as air temperature, process temperature, rotational speed, torque and tool wear.
+Machine operating conditions can provide useful signals for maintenance planning. MachineryIQ explores a small predictive-maintenance workflow using industrial-style sensor features such as air temperature, process temperature, rotational speed, torque and tool wear.
 
 The application validates input data, trains a class-balanced Random Forest model on generated examples, estimates a failure probability, maps it to a demonstration risk band, and exposes the result through FastAPI and Streamlit.
 
@@ -30,7 +30,7 @@ The application validates input data, trains a class-balanced Random Forest mode
 
 ## Architecture
 
-<img src="assets/architecture.svg" alt="AEGIS AI system architecture" width="100%">
+<img src="assets/architecture.svg" alt="MachineryIQ system architecture" width="100%">
 
 ## Implemented modules
 
@@ -58,8 +58,8 @@ These thresholds are illustrative UI rules, not validated alarm limits or operat
 ## Quick start
 
 ```bash
-git clone https://github.com/sharau09/AEGIS-AI.git
-cd AEGIS-AI
+git clone https://github.com/sharau09/MachineryIQ.git
+cd MachineryIQ
 python -m venv .venv
 ```
 
@@ -109,7 +109,7 @@ FastAPI is exposed on port 8000 and Streamlit on port 8501.
 ```bash
 pytest -q
 ```
-See [GitHub Actions](https://github.com/sharau09/AEGIS-AI/actions).
+See [GitHub Actions](https://github.com/sharau09/MachineryIQ/actions).
 
 ## Technology
 

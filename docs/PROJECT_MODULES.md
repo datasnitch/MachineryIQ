@@ -1,4 +1,4 @@
-# AEGIS AI — Project Modules
+# MachineryIQ — Project Modules
 
 1. **Data ingestion:** loads sensor CSV data and checks required fields.
 2. **Data generation:** creates synthetic demo telemetry for offline development.

@@ -7,8 +7,8 @@ from aegis.config import DATA_PATH, MODEL_PATH, FEATURES
 from aegis.data import load_dataset
 from aegis.predict import load_model, predict_one
 
-st.set_page_config(page_title="AEGIS AI | Predictive Maintenance", page_icon="🛡️", layout="wide")
-st.title("🛡️ AEGIS AI")
+st.set_page_config(page_title="MachineryIQ | Predictive Maintenance", page_icon="🛡️", layout="wide")
+st.title("🛡️ MachineryIQ")
 st.caption("Intelligent predictive maintenance • Machine failure risk monitoring")
 st.info("Demo mode: generated sensor data is synthetic. Do not use this prototype for real-world safety decisions.")
 if not DATA_PATH.exists() or not MODEL_PATH.exists():

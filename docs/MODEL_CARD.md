@@ -1,7 +1,7 @@
-# AEGIS AI — Model Card
+# MachineryIQ — Model Card
 
 ## Model overview
-AEGIS AI is an educational binary classification prototype intended to demonstrate a machine-learning workflow for predictive maintenance. The current training pipeline uses a scikit-learn Random Forest classifier.
+MachineryIQ is an educational binary classification prototype intended to demonstrate a machine-learning workflow for predictive maintenance. The current training pipeline uses a scikit-learn Random Forest classifier.
 
 ## Intended use
 - Learning and portfolio demonstration
